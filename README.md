@@ -2,6 +2,8 @@
 
 An easter egg for Claude Code. Type **dungeon crawler carl** (any case) in the prompt box and a GLURP! GLURP! sticker pops up behind the conversation, wobbles for a second, and zooms away.
 
+![The GLURP! GLURP! sticker tilted over the conversation in the Claude desktop app's Code tab, showing through the message panels](docs/screenshot-desktop.png)
+
 - The way it arrives is random: it grows from a point, zips in from off-screen, pops out of nowhere, or drops in with a bounce. The way it leaves is random too, and doesn't have to match.
 - It plays once each time the phrase appears. Delete the phrase from the box to arm it again.
 - `/glurp` plays it on demand.
