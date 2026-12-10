@@ -1,0 +1,6 @@
+{
+  "name": "claude-glurp-glurp",
+  "owner": { "name": "dmchale" },
+  "description": "A GLURP! GLURP! sticker easter egg for Claude Code",
+  "plugins": [{ "name": "glurp-glurp", "source": "./" }]
+}
