@@ -48,6 +48,8 @@ The mod is a Claude Code hooks module, `hooks/register.tsx`. It watches what you
 
 To show the sticker it sets a backdrop scene (`$.theme.set`), draws the sticker as a single animated SVG in a `Backdrop` hook, and clears the theme when the animation is done. The sticker is plain vector shapes and text, with nothing downloaded. It starts after a short invisible lead-in so the backdrop has time to load, and every exit ends fully transparent.
 
+Tests are in `tests/`; run them with `claude plugin test .`.
+
 ## Not affiliated
 
 *Dungeon Crawler Carl* is a book series by Matt Dinniman. This is a fan-made nod to it, with the sticker redrawn from scratch as SVG. It isn't affiliated with or endorsed by the author or his publishers.
